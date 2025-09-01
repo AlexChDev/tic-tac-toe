@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<GridPane fx:controller="ch.supsi.tictactoe.frontend.controller.GameController" xmlns:fx="http://javafx.com/fxml" alignment="center" hgap="10" vgap="10">
+    <padding><Insets top="40" right="40" bottom="40" left="40"/></padding>
+
+    <Button fx:id="b00" GridPane.columnIndex="0" GridPane.rowIndex="0" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+    <Button fx:id="b01" GridPane.columnIndex="0" GridPane.rowIndex="1" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+    <Button fx:id="b02" GridPane.columnIndex="0" GridPane.rowIndex="2" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+    <Button fx:id="b10" GridPane.columnIndex="1" GridPane.rowIndex="0" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+    <Button fx:id="b11" GridPane.columnIndex="1" GridPane.rowIndex="1" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+    <Button fx:id="b12" GridPane.columnIndex="1" GridPane.rowIndex="2" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+    <Button fx:id="b20" GridPane.columnIndex="2" GridPane.rowIndex="0" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+    <Button fx:id="b21" GridPane.columnIndex="2" GridPane.rowIndex="1" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+    <Button fx:id="b22" GridPane.columnIndex="2" GridPane.rowIndex="2" minHeight="150" minWidth="150" onAction="#handleButtonClick" >
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font name="Comic Sans MS" size="60.0"/>
+        </font>
+    </Button>
+
+</GridPane>

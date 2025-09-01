@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SeparatorMenuItem?>
+
+<MenuBar id="menuBar" fx:id="menuBar" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ch.supsi.tictactoe.frontend.controller.MenuBarController">
+    <Menu mnemonicParsing="false" text="%ui.menu.file">
+        <MenuItem fx:id="miNew" mnemonicParsing="false" onAction="#newGame" text="%ui.menuitem.new" />
+        <MenuItem fx:id="miOpen" mnemonicParsing="false" onAction="#openGame" text="%ui.menuitem.open" />
+        <SeparatorMenuItem mnemonicParsing="false" />
+        <MenuItem fx:id="miSave" mnemonicParsing="false" onAction="#saveGame" text="%ui.menuitem.save" />
+        <MenuItem fx:id="miSaveAs" mnemonicParsing="false" onAction="#saveGameAs" text="%ui.menuitem.saveas" />
+        <SeparatorMenuItem mnemonicParsing="false" />
+        <MenuItem fx:id="miQuit" mnemonicParsing="false" onAction="#quit" text="%ui.menuitem.quit" />
+    </Menu>
+    <Menu mnemonicParsing="false" text="%ui.menu.edit">
+        <Menu mnemonicParsing="false" text="%ui.menu.preferences">
+            <MenuItem fx:id="miColors" mnemonicParsing="false" onAction="#editColors" text="%ui.menuitem.colors"/>
+            <MenuItem fx:id="miSymbols" mnemonicParsing="false" onAction="#editSymbols" text="%ui.menuitem.symbols" />
+            <Menu mnemonicParsing="false" text="%ui.menu.language">
+                <MenuItem fx:id="setItaliano" mnemonicParsing="false" onAction="#editLanguage" text="Italian" userData="it-CH"/>
+                <MenuItem fx:id="setEnglish_UK" mnemonicParsing="false" onAction="#editLanguage" text="English_UK" userData="en-UK"/>
+                <MenuItem fx:id="setEnglish_US" mnemonicParsing="false" onAction="#editLanguage" text="English_US" userData="en-US"/>
+                <MenuItem fx:id="setGerman" mnemonicParsing="false" onAction="#editLanguage" text="German" userData="de-DE"/>
+            </Menu>
+        </Menu>
+    </Menu>
+    <Menu mnemonicParsing="false" text="%ui.menu.help">
+        <MenuItem fx:id="miAbout" mnemonicParsing="false" onAction="#showAbout" text="About" />
+    </Menu>
+</MenuBar>

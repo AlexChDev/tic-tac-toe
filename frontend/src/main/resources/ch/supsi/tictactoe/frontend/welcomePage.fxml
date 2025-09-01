@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+        <?import javafx.scene.control.Button?>
+        <?import javafx.scene.image.ImageView?>
+        <?import javafx.scene.layout.BorderPane?>
+        <?import javafx.scene.layout.GridPane?>
+        <?import javafx.scene.layout.StackPane?>
+        <?import javafx.scene.text.Font?>
+        <?import javafx.scene.text.Text?>
+        <?import javafx.scene.text.TextAlignment?>
+
+<?import javafx.scene.image.Image?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="ch.supsi.tictactoe.frontend.controller.WelcomePageController"
+            prefHeight="600.0" prefWidth="550.0">
+<top>
+    <StackPane prefHeight="50.0" prefWidth="600.0" style="-fx-background-color: #1976D2;">
+        <Text text="Welcome to TicTacToe" fill="WHITE">
+            <font>
+                <Font name="Arial" size="24" />
+            </font>
+        </Text>
+    </StackPane>
+</top>
+<center>
+    <StackPane>
+        <GridPane hgap="10.0" vgap="10.0" style="-fx-background-color: #EEEEEE; -fx-padding: 20px;">
+            <ImageView fitHeight="512" fitWidth="512" pickOnBounds="true" preserveRatio="true">
+              <image>
+                  <Image  url="@tictactoe.png" />
+              </image>
+            </ImageView>
+        </GridPane>
+    </StackPane>
+</center>
+<bottom>
+    <StackPane prefHeight="50.0" prefWidth="600.0">
+        <Button text="Start Game" onAction="#handleStartButtonAction" style="-fx-background-color: #1976D2; -fx-text-fill: WHITE;">
+            <font>
+                <Font name="Arial" size="18" />
+            </font>
+        </Button>
+    </StackPane>
+</bottom>
+</BorderPane>
+
+
